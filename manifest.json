@@ -1,0 +1,27 @@
+{
+  "name": "ヒナンクンレン｜避難訓練の計画・経路・人数確認",
+  "short_name": "ヒナンクンレン",
+  "description": "学級：在籍数・教室・第1経路／第2経路（通る場所を順に：例 2階東廊下→東階段→昇降口→校庭A列）・校庭での並ぶ位置。想定：地震（揺れ→机の下→避難）、火災（出火場所をえらぶ）、不審者（入った場所）、引き渡し。出火場所や使えない場所を通る学",
+  "id": "/hinan-kunren/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#ea580c",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
